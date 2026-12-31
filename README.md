@@ -20,3 +20,18 @@ Rather than stretching the metal axially, space-filling fractal curves (Peano, H
 pip install -r requirements.txt
 python fractal_geometry.py
 python hyperelastic_mechanics.py
+## Design Trade-offs Across Interconnect Topologies
+
+| Topology | Primary Stretch Mode | Area Fill Factor | Electrical Resistance Penalty | Key Application Advantage |
+| :--- | :--- | :---: | :---: | :--- |
+| **Serpentine** | Uniaxial uncoiling | Low–Moderate | Low | Simple routing between rigid device islands |
+| **Hilbert / Moore** | Biaxial / isotropic uncoiling | High | High (longer path) | Conformal epidermal sensors & radio-frequency coils |
+| **Peano** | Directionally tunable biaxial | High | High | Matches anisotropic skin/organ strain fields |
+| **Vicsek / Greek Cross** | Radial / multi-directional | Moderate | Moderate | Uniform stress distribution around central nodes |
+
+### Governing Trade-off
+Increasing fractal order $n$ increases total trace arc length $L_{\text{arc}}$ and expands geometric stretchability, but increases DC electrical resistance linearly ($R = \rho L_{\text{arc}} / A$) and introduces sharper bend radii that require careful arc smoothing to avoid local stress concentrations.
+
+## License
+
+MIT License — Copyright (c) 2026 Tushar V S.
